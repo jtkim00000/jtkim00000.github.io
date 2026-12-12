@@ -618,7 +618,110 @@
 
     <div class="card-list">
 
-      <div class="card" data-images='[
+  <div class="card" data-images='["assets/riscv-soc-images/cpu-datapath.png"]'>
+      <div class="carousel">
+        <button class="carousel-arrow left">&lsaquo;</button>
+        <div class="carousel-track">
+          <img class="carousel-img prev" alt="">
+          <img class="carousel-img current" alt="">
+          <img class="carousel-img next" alt="">
+        </div>
+        <button class="carousel-arrow right">&rsaquo;</button>
+        <p class="carousel-counter"></p>
+      </div>
+
+      <div class="card-body">
+        <div class="card-with-year">
+          <p class="card-title">RISC-V SoC</p>
+          <span class="card-year"></span>
+        </div>
+
+        <p class="card-desc">
+          Building a computer on fpga centered around a custom 32-bit RISC-V CPU implemented with DDR3 SDRAM, a memory-mapped 640x480 px VGA display, UART communication, and keyboard input through memory-mapped peripherals.
+        </p>
+
+        <div class="card-tags">
+          <span class="tag">SystemVerilog RTL</span>
+          <span class="tag">UVM</span>
+          <span class="tag">Xilinx FPGA</span>
+        </div>
+
+        <div class="card-links">
+          Documentation: <a href="https://github.com/jtkim00000/RiscV-SoC" target="_blank" rel="noopener">github.com/jtkim00000/RiscV-SoC →</a>
+        </div>
+      </div>
+    </div> 
+
+    <div class="card" data-images='["assets/riscv-cpu-images/RISCV_CPU_Datapath_Final.png","assets/riscv-cpu-images/riscv-hazard-verification.png","assets/riscv-cpu-images/custom-riscv-single-cycle-datapath.png"]'>
+      <div class="carousel">
+        <button class="carousel-arrow left">&lsaquo;</button>
+        <div class="carousel-track">
+          <img class="carousel-img prev" alt="">
+          <img class="carousel-img current" alt="">
+          <img class="carousel-img next" alt="">
+        </div>
+        <button class="carousel-arrow right">&rsaquo;</button>
+        <p class="carousel-counter"></p>
+      </div>
+
+      <div class="card-body">
+        <div class="card-with-year">
+          <p class="card-title">Custom RISC-V Pipelined CPU</p>
+          <span class="card-year"></span>
+        </div>
+
+        <p class="card-desc">
+          Designed a custom 5-stage Pipelined RV32I CPU in Verilog. 
+          The CPU is capable of forwarding, pipeline stalling, and register write-through for full hazard resolution. Hardwired Control Unit, Harvard Architecture.
+        </p>
+
+        <div class="card-tags">
+          <span class="tag">Verilog HDL</span>
+          <span class="tag">Computer Architecture</span>
+          <span class="tag">GTKWave</span>
+        </div>
+
+        <div class="card-links">
+          Documentation: <a href="https://github.com/jtkim00000/riscv-cpu" target="_blank" rel="noopener">Github →</a>
+        </div>
+      </div>
+    </div>  <div class="card" data-images='[
+    "assets/lc3-cpu-images/lc3-datapath.png",
+    "assets/lc3-cpu-images/lc3-fsm.png",
+    "assets/lc3-cpu-images/lc3-microsequencer.png"
+    ]'>
+      <div class="carousel">
+        <button class="carousel-arrow left">&lsaquo;</button>
+        <div class="carousel-track">
+          <img class="carousel-img prev" alt="">
+          <img class="carousel-img current" alt="">
+          <img class="carousel-img next" alt="">
+        </div>
+        <button class="carousel-arrow right">&rsaquo;</button>
+        <p class="carousel-counter"></p>
+      </div>
+
+      <div class="card-body">
+        <div class="card-with-year">
+          <p class="card-title">LC-3 CPU</p>
+          <span class="card-year">*images are from the Appendicies of Patt and Patel*</span>
+        </div>
+
+        <p class="card-desc">
+          Built a Verilog RTL implementation of the CPU from Little Computer 3, implementing 17-instruction subset. Multi-cycle CPU, Microprogrammed Control Unit, Von Neumann Architecture.
+        </p>
+
+        <div class="card-tags">
+          <span class="tag">Verilog HDL</span>
+          <span class="tag">Computer Architecture</span>
+          <span class="tag">GTKWave</span>
+        </div>
+
+        <div class="card-links">
+          Documentation: <a href="https://github.com/jtkim00000/lc3-cpu" target="_blank" rel="noopener">Github →</a>
+        </div>
+      </div>
+    </div> <div class="card" data-images='[
       "assets/gemm-series-images/Figure_1.png"
     ]'>
       <div class="carousel">
@@ -819,42 +922,6 @@
 
         <div class="card-links">
           Documentation: <a href="https://github.com/jtkim00000/noise-detector-pcb" target="_blank" rel="noopener">Github →</a>
-        </div>
-      </div>
-    </div> <div class="card" data-images='[
-    "assets/lc3-cpu-images/lc3-datapath.png",
-    "assets/lc3-cpu-images/lc3-fsm.png",
-    "assets/lc3-cpu-images/lc3-microsequencer.png"
-    ]'>
-      <div class="carousel">
-        <button class="carousel-arrow left">&lsaquo;</button>
-        <div class="carousel-track">
-          <img class="carousel-img prev" alt="">
-          <img class="carousel-img current" alt="">
-          <img class="carousel-img next" alt="">
-        </div>
-        <button class="carousel-arrow right">&rsaquo;</button>
-        <p class="carousel-counter"></p>
-      </div>
-
-      <div class="card-body">
-        <div class="card-with-year">
-          <p class="card-title">LC-3 CPU</p>
-          <span class="card-year">*images are from the Appendicies of Patt and Patel*</span>
-        </div>
-
-        <p class="card-desc">
-          Built a Verilog RTL implementation of the CPU from Little Computer 3, implementing 17-instruction subset. Multi-cycle CPU, Microprogrammed Control Unit, Von Neumann Architecture.
-        </p>
-
-        <div class="card-tags">
-          <span class="tag">Verilog HDL</span>
-          <span class="tag">Computer Architecture</span>
-          <span class="tag">GTKWave</span>
-        </div>
-
-        <div class="card-links">
-          Documentation: <a href="https://github.com/jtkim00000/lc3-cpu" target="_blank" rel="noopener">Github →</a>
         </div>
       </div>
     </div> <div class="card" data-images='[
